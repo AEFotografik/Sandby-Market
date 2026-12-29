@@ -1,6 +1,6 @@
 /* =========================================================
    SANDBYS SUPERMARKET – global stil
-   Färgtema: Ljusare grön, orange och vitt (matchar fasaden)
+   Färgtema: Ljusare grön, orange och vitt
    ========================================================= */
 :root {
   --white: #FFFFFF;
@@ -26,7 +26,7 @@ button, input, textarea, select { font: inherit; }
 .announcement { min-height: 31px; padding: 7px 5vw; background: var(--green-dark); color: var(--white); text-align: center; font-size: 10px; font-weight: 800; letter-spacing: .16em; }
 .announcement span { color: #FFD9C7; margin-left: 9px; }
 
-/* Header & ny skylt-logga */
+/* Header & skylt-logga */
 .site-header { height: 83px; padding: 0 6vw; display: flex; align-items: center; justify-content: space-between; background: var(--white); border-bottom: 1px solid #1b2a1e14; position: relative; z-index: 5; }
 .brand-sign { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 0.88; text-decoration: none; }
 .sign-sandbys {
@@ -65,7 +65,7 @@ button, input, textarea, select { font: inherit; }
 .main-nav > a:not(.nav-cta) { padding: 10px 0; border-bottom: 2px solid transparent; }
 .main-nav > a.active, .main-nav > a:not(.nav-cta):hover { border-color: var(--orange); }
 .nav-cta { padding: 13px 18px; background: var(--orange); color: var(--white); border-radius: 3px; }
-.menu-toggle { display: none; border: 0; background: none; color: var(--ink); font-size: 25px; }
+.menu-toggle { display: none; border: 1px solid #1b2a1e26; background: var(--white); color: var(--ink); font-size: 12px; font-weight: 800; padding: 8px 12px; border-radius: 3px; }
 
 /* Hero */
 .hero {
@@ -90,7 +90,7 @@ h1 em, h2 em { color: var(--orange); font-style: normal; }
 .hero-intro { max-width: 430px; color: var(--muted); font-size: 16px; line-height: 1.7; }
 .hero-actions { display: flex; align-items: center; gap: 25px; margin-top: 30px; }
 
-.button { display: inline-flex; justify-content: center; align-items: center; gap: 23px; padding: 16px 21px; border: 0; border-radius: 3px; font-size: 12px; font-weight: 800; cursor: pointer; transition: transform .2s, background .2s; }
+.button { display: inline-flex; justify-content: center; align-items: center; padding: 16px 22px; border: 0; border-radius: 3px; font-size: 12px; font-weight: 800; cursor: pointer; transition: transform .2s, background .2s; }
 .button:hover { transform: translateY(-3px); }
 .button-green { background: var(--green-dark); color: var(--white); }
 .button-white { background: var(--white); color: var(--orange); }
@@ -99,17 +99,13 @@ h1 em, h2 em { color: var(--orange); font-style: normal; }
 .button-full { width: 100%; }
 
 .text-link { font-size: 12px; font-weight: 800; border-bottom: 2px solid var(--orange); padding-bottom: 6px; }
-.text-link span { margin-left: 8px; color: var(--orange); }
-
-.hero-stamp { position: absolute; width: 104px; height: 104px; border-radius: 50%; background: var(--green); color: var(--white); right: 2%; bottom: -45px; display: flex; flex-direction: column; justify-content: center; align-items: center; transform: rotate(10deg); box-shadow: 0 5px 0 var(--ink); z-index: 3; }
-.hero-stamp b { font-family: var(--display); font-size: 22px; }
-.hero-stamp span { font-size: 8px; text-align: center; line-height: 1.1; font-weight: 800; }
 
 .hero-visual { position: relative; min-height: 440px; }
 .hero-bg-img { width: 100%; height: 440px; object-fit: cover; border-radius: 8px; display: block; }
 .photo-tag { position: absolute; bottom: 20px; left: -12px; background: var(--orange); color: var(--white); padding: 12px 15px; font-size: 9px; font-weight: 800; letter-spacing: .1em; transform: rotate(-4deg); }
-.photo-tag span { font-size: 15px; margin-left: 9px; }
-.hero-note { position: absolute; top: 14px; right: -12px; width: 96px; height: 96px; display: grid; place-items: center; border: 2px solid var(--white); border-radius: 50%; background: var(--orange); color: var(--white); font-family: var(--display); font-weight: 700; font-size: 15px; text-align: center; transform: rotate(9deg); }
+.hero-stamp { position: absolute; top: 14px; right: -16px; width: 104px; height: 104px; border-radius: 50%; background: var(--green); color: var(--white); display: flex; flex-direction: column; justify-content: center; align-items: center; transform: rotate(10deg); box-shadow: 0 5px 0 var(--ink); z-index: 3; }
+.hero-stamp b { font-family: var(--display); font-size: 22px; }
+.hero-stamp span { font-size: 8px; text-align: center; line-height: 1.1; font-weight: 800; }
 
 /* Sektioner */
 .section-pad { padding: 85px 8vw; }
@@ -117,7 +113,7 @@ h1 em, h2 em { color: var(--orange); font-style: normal; }
 .section-heading h2, .hours-section h2, .contact-aside h2 { font-size: clamp(37px, 5vw, 57px); line-height: .98; margin: 0; }
 .sticker, .snack-badge, .pill-label { display: inline-block; width: fit-content; padding: 9px 12px; background: var(--white); color: var(--ink); font-size: 9px; font-weight: 800; letter-spacing: .1em; transform: rotate(-3deg); }
 
-/* Veckans snackisar (sida 3) */
+/* Veckans snackisar */
 .social-section { background: var(--off-white); }
 .heading-dot { color: var(--orange); }
 .pill-label { background: var(--green); color: var(--white); transform: rotate(2deg); }
@@ -130,17 +126,26 @@ h1 em, h2 em { color: var(--orange); font-style: normal; }
 .snack-badge { position: absolute; top: 18px; left: 18px; transform: rotate(-4deg); font-size: 8px; }
 .snack-img { max-width: 82%; max-height: 270px; object-fit: contain; filter: drop-shadow(0 14px 18px rgba(0,0,0,0.12)); }
 
-/* Om butiken (sida 4 – inga symboler i bakgrunden) */
+/* Om butiken */
 .about-strip { background: var(--green-soft); padding: 75px 10vw; display: grid; grid-template-columns: 1.1fr 1fr; gap: 45px; align-items: center; }
 .about-strip h2 { font-size: clamp(37px, 5vw, 58px); line-height: .95; margin: 0; }
 .about-copy { font-size: 14px; line-height: 1.8; max-width: 440px; color: var(--muted); }
 .about-copy p { margin-bottom: 20px; }
 
-/* Hitta hit CTA */
-.locator-cta { background: var(--orange); color: var(--white); display: flex; align-items: center; justify-content: space-between; gap: 25px; position: relative; overflow: hidden; }
-.locator-cta .eyebrow { color: #FFE6DA; }
-.locator-cta h2 { font-size: clamp(39px, 5vw, 61px); line-height: .94; margin: 0 0 15px; }
-.locator-cta p:last-child { margin: 0; font-size: 13px; }
+/* Hitta hit – Brunnshög-upplägg i butikens färger */
+.visit-section { background: var(--orange); color: var(--white); }
+.visit-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; }
+.visit-info .eyebrow { color: #FFE6DA; }
+.visit-info h2 { font-size: clamp(38px, 4.6vw, 58px); line-height: 1.02; margin: 0 0 22px; }
+.visit-meta { list-style: none; padding: 0; margin: 0 0 26px; display: grid; gap: 8px; font-size: 15px; font-weight: 700; }
+.visit-hours-block { margin-bottom: 28px; }
+.visit-hours-block h3 { font-size: 20px; margin: 0 0 12px; letter-spacing: -.02em; }
+.visit-hours { margin: 0; max-width: 420px; }
+.visit-hours div { display: flex; justify-content: space-between; gap: 20px; padding: 10px 0; border-bottom: 1px solid #ffffff38; font-size: 14px; }
+.visit-hours dt { font-weight: 700; }
+.visit-hours dd { margin: 0; font-weight: 600; }
+.visit-map { min-height: 360px; border-radius: 6px; overflow: hidden; background: var(--green-soft); box-shadow: 0 14px 30px rgba(0,0,0,0.16); }
+.visit-map iframe { width: 100%; height: 360px; border: 0; display: block; }
 
 /* Footer */
 .site-footer { padding: 45px 8vw 25px; background: var(--green-dark); color: var(--white); }
@@ -200,7 +205,7 @@ h1 em, h2 em { color: var(--orange); font-style: normal; }
 /* Mobilanpassning */
 @media (max-width: 800px) {
   .site-header { height: 70px; padding: 0 5vw; }
-  .menu-toggle { display: block; }
+  .menu-toggle { display: inline-flex; align-items: center; }
   .main-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; padding: 20px 6vw 25px; background: var(--white); flex-direction: column; align-items: stretch; gap: 8px; box-shadow: 0 12px 20px rgba(0,0,0,0.08); }
   .main-nav.open { display: flex; }
   .main-nav > a:not(.nav-cta) { padding: 10px 0; }
@@ -208,12 +213,13 @@ h1 em, h2 em { color: var(--orange); font-style: normal; }
   .hero { grid-template-columns: 1fr; padding: 55px 7vw 65px; gap: 35px; }
   .hero-visual { min-height: 300px; }
   .hero-bg-img { height: 320px; }
-  .hero-stamp { bottom: -15px; right: 0; }
+  .hero-stamp { top: -18px; right: 0; }
   .section-pad { padding: 60px 7vw; }
   .snack-grid { grid-template-columns: 1fr 1fr; }
   .snack-card:last-child { grid-column: span 2; min-height: 260px; }
   .about-strip { grid-template-columns: 1fr; padding: 55px 7vw; gap: 20px; }
-  .locator-cta { align-items: flex-start; flex-direction: column; padding: 60px 7vw; }
+  .visit-grid { grid-template-columns: 1fr; gap: 28px; }
+  .visit-map, .visit-map iframe { min-height: 300px; height: 300px; }
   .footer-top { flex-wrap: wrap; }
   .footer-top > p { font-size: 16px; }
   .footer-links { width: 100%; }
